@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Confidential credentials
+.env
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# Log files
+logs/
+*.log
+
+# Machine learning models
+models/*.pkl
+models/*.joblib
+
+# VS Code settings
+.vscode/
+
+# Windows temporary files
+Thumbs.db
